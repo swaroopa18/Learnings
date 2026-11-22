@@ -3,27 +3,25 @@ import CustomInput from '@/components/CustomInput'
 import { Link, router } from 'expo-router'
 import { useState } from 'react'
 import { Alert, Text, View } from 'react-native'
-import { signin } from '../../../lib/appwrite'
 
 const SignIn = () => {
   const [isSubmitting, setisSubmitting] = useState(false)
   const [form, setform] = useState({ email: '', password: '' })
 
-  const submit = async () => {
+  const submit = () => {
     if (!form.email || !form.password){
-      Alert.alert('Error', 'Please enter valid details')
+      Alert.alert('Please enter valid details')
       return;
     }
 
     setisSubmitting(true)
 
     try {
-      await signin({ email: form.email, password: form.password })
-      Alert.alert('Success', 'Signed in successfully')
-      router.replace('/(tabs)')
+      //appwrite signin function
+      Alert.alert('Signed in successfully')
+      router.replace('/')
     } catch (error: any) {
-      console.error('Sign in error:', error);
-      Alert.alert('Error', error?.message || 'Failed to sign in')
+      Alert.alert('Error', error)
     } finally {
       setisSubmitting(false)
     }
