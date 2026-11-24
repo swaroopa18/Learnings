@@ -108,7 +108,7 @@ function App() {
 
 Keep counter state inside `Counter`, not `App`.
 
-## 7. Lifting Content Up
+## 7. Lifting Content Up or Component composition
 
 - Pass expensive JSX from a parent through `children` or props.
 - When the stateful wrapper re-renders, unchanged child elements can retain their identity.
