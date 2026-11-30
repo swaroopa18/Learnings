@@ -20,7 +20,7 @@ const Profile = () => {
 
   const [loading, setLoading] = useState(false);
   const loadingRef = useRef(false);
-  const flatListRef = useRef(null);
+  const flatListRef = useRef<FlatList<string>>(null);
 
   // Load more messages
   const loadMore = useCallback(() => {
@@ -50,7 +50,7 @@ const Profile = () => {
     }, 1000);
   }, [messages.length]);
 
-  const renderItem = useCallback(({ item, index }) => (
+  const renderItem = useCallback(({ item, index }: { item: string; index: number }) => (
     <View
       style={{
         width: '50%',
@@ -115,7 +115,7 @@ const Profile = () => {
         })}
 
         ListFooterComponent={
-          loading ? <ActivityIndicator size="large" /> : null
+          loading ? <ActivityIndicator size="large" /> : undefined
         }
       />
     </SafeAreaView>

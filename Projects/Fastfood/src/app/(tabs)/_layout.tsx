@@ -85,6 +85,15 @@ export default function _layout() {
         }} >
       </Tabs.Screen>
       <Tabs.Screen
+        name='chat'
+        options={{
+          title: 'Chat',
+          tabBarIcon: ({ focused }) => <TabBarIcon title='Chat'
+            icon={{
+              uri: 'https://img.icons8.com/ios-filled/100/user.png',
+            }} focused={focused} />,
+        }} ></Tabs.Screen>
+      <Tabs.Screen
         name='profile'
         options={{
           title: 'Profile',

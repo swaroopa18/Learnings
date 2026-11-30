@@ -2,6 +2,7 @@ import { useFonts } from 'expo-font';
 import { SplashScreen, Stack } from "expo-router";
 import { useEffect } from "react";
 
+import { ChatProvider } from '../hooks/useChat';
 import useAuthStore from '../../store/auth.store';
 import './global.css';
 
@@ -31,6 +32,11 @@ export default function RootLayout() {
   if (!isFontsLoaded || isLoading) return null;
 
   return (
-    <Stack screenOptions={{ headerShown: false }}/>
+    <ChatProvider>
+      <Stack screenOptions={{ headerShown: false }}>
+        <Stack.Screen name="(tabs)" />
+        <Stack.Screen name="(auth)" />
+      </Stack>
+    </ChatProvider>
   );
 }
