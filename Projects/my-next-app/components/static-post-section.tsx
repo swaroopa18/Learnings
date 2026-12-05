@@ -1,3 +1,4 @@
+import { getPosts } from "@/lib/utils";
 import Link from "next/link";
 
 type Post = {
@@ -5,10 +6,9 @@ type Post = {
     title: string;
 };
 
+
 export async function StaticPostsSection() {
-    "use cache";
-    const response = await fetch("https://jsonplaceholder.typicode.com/posts");
-    const posts: Post[] = await response.json();
+    const posts: Post[] = await getPosts();
 
     return (
         <section className="space-y-4">
