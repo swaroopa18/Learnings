@@ -142,3 +142,12 @@ function createOrder = (cart)=> {
 }
 
 ```
+
+- await does not block the entire JavaScript program. It pauses only the current async function while other JavaScript can continue running.
+
+Q: Why do we need async before a function that uses await, and why does JavaScript throw an error if we omit it?
+1. async tells the JavaScript engine that the function can pause execution while waiting for a Promise without blocking the main thread and will always return a Promise
+1. async makes a function always return a Promise.
+2. The await keyword pauses the execution of the current async function until the awaited Promise settles.
+3. Other JavaScript code can continue executing while that function is paused.
+4. Once the Promise fulfills, the remaining lines inside the async function execute.
