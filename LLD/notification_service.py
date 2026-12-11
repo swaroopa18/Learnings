@@ -146,7 +146,7 @@ class NotificationService:
 
             context = channel.get_context(user)
 
-            message = template.render(
+            message = template.`render(
                 channel.name,
                 **context
             )
