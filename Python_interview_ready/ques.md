@@ -1,0 +1,2 @@
+• + (__add__) → New object, new memory address (id changes). Existing references stay untouched.
+• += (__iadd__) → Same object (for mutable types like list), same memory address (id stays the same). All references to that object see the change.
