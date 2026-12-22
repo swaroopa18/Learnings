@@ -99,6 +99,7 @@
 1.  [547-no-of-provinces](../DSA/graphs/547_no_of_provinces.py)
 2.  [802-safe-nodes](../DSA/graphs/802-safe-nodes.py)
 3.  [200_Number_of_Islands](../DSA/graphs/200_Number_of_Islands.py)
+4.  [695_max_area_of_island](../DSA/graphs/695_max_area_of_island.py)
 
 # Trees
 
