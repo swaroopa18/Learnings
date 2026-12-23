@@ -33,7 +33,7 @@ while (!isSucceded && attempts < MAX_ATTEMPTS) {
     attempts++;
 }
 
-//using .then and .catch you cannot set the value
+//using .then and .catch you cannot set the value, even if you set the value then it will updated in future by the time you already completed while loop execution
 //but using recursive way you can achieve that
 
 

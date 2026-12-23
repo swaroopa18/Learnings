@@ -117,6 +117,7 @@
 12. [103_Binary_Tree_Zigzag_Level_Order_Traversal](../DSA/tree/103_Binary_Tree_Zigzag_Level_Order_Traversal.py)
 13. [199_Binary_Tree_Right_Side_View](../DSA/tree//199_Binary_Tree_Right_Side_View.py)
 14. [993_Cousins_in_Binary_Tree](../DSA/tree/993_Cousins_in_Binary_Tree.py)
+15. [235_lowest_common_ancestor_bst](../DSA/tree/235_lowest_common_ancestor_bst.py)
 
 # Heaps
 
