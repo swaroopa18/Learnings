@@ -118,6 +118,7 @@
 13. [199_Binary_Tree_Right_Side_View](../DSA/tree//199_Binary_Tree_Right_Side_View.py)
 14. [993_Cousins_in_Binary_Tree](../DSA/tree/993_Cousins_in_Binary_Tree.py)
 15. [235_lowest_common_ancestor_bst](../DSA/tree/235_lowest_common_ancestor_bst.py)
+16. [235_lowest_common_ancestor_bst](../DSA/tree/236_lowest_common_ancestor.py)
 
 # Heaps
 
