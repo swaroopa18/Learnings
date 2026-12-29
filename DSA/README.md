@@ -120,6 +120,7 @@
 15. [235_lowest_common_ancestor_bst](../DSA/tree/235_lowest_common_ancestor_bst.py)
 16. [235_lowest_common_ancestor_bst](../DSA/tree/236_lowest_common_ancestor.py)
 17. [98_validate_bst](../DSA/tree/98_validate_bst.py)
+18. [98_validate_bst](../DSA/tree/270_closest_value.py)
 
 # Heaps
 
